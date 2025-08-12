@@ -10,16 +10,20 @@ PROPOSAL_TEMPLATE = """
 
 Dear [Client Name/Hiring Manager],
 
-I am writing to express my strong interest in the [Job Title] position I found on [Platform, e.g., Freelancer.com]. With my background in [mention 1-2 key transferable skills, e.g., customer service, data analysis], I am confident I can deliver the results you are looking for.
+I am writing to express my strong interest in the [Job Title] position I found on [Platform, e.g., Freelancer.com]. 
 
-While I am building my experience in [specific field of the job], I have a proven track record of:
-- [Mapped Skill 1]: [Briefly explain how your skill is relevant to the job, e.g., "Successfully managing client communications and resolving issues promptly, which aligns with your need for clear updates."]
-- [Mapped Skill 2]: [Briefly explain another relevant skill, e.g., "Analyzing data to identify trends and inform decisions, which will be valuable for optimizing project outcomes."]
-- [Mapped Skill 3]: [Optional: Add a third skill if highly relevant.]
+While I am new to the field of [specific field of the job], I am a dedicated and fast-learning professional with a strong foundation in the following areas:
+- **[Mapped Skill 1]:** [Brief explanation of skill relevance]
+- **[Mapped Skill 2]:** [Brief explanation of skill relevance]
+- **[Mapped Skill 3]:** [Optional: Brief explanation of skill relevance]
 
-I am a fast learner, highly motivated, and dedicated to producing high-quality work. I am excited by the opportunity to contribute to your project and am eager to apply my skills to a new challenge.
+I understand the importance of proven results. To demonstrate my capabilities, I have developed a portfolio of projects that showcase my hands-on ability to [mention a key activity related to the job, e.g., 'manage data effectively' or 'build web components'].
 
-I am available to discuss this opportunity further at your convenience. Thank you for your time and consideration.
+**You can view my work here:** [Portfolio URL]
+
+I am confident that my skills and the practical examples in my portfolio make me a great candidate for this project. I am eager to apply my knowledge and contribute to your success.
+
+Thank you for your time and consideration. I look forward to hearing from you.
 
 Sincerely,
 [Your Name]

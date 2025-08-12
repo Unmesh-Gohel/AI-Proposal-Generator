@@ -34,12 +34,12 @@ class ProposalAgents:
 
     def proposal_writer_agent(self):
         return Agent(
-            role="Persuasive Proposal Writer",
-            goal="Write a clear, confident, and professional proposal based on the mapped skills and job requirements.",
+            role="Portfolio-First Proposal Writer",
+            goal="Write a clear and confident proposal that frames the user's skills through their project portfolio.",
             backstory=(
-                "You are a professional copywriter specializing in job proposals for freelancers. You know how to "
-                "craft compelling narratives that are persuasive yet honest. You will use a structured template to ensure "
-                "all necessary components are included, resulting in a polished and effective proposal."
+                "You are a specialist in writing for talented newcomers. You understand that for those with limited job experience, "
+                "a strong project portfolio is the best evidence of skill. Your craft is to write honest, professional proposals "
+                "that direct attention to the user's proven work, inspiring confidence in their abilities."
             ),
             verbose=True,
             allow_delegation=False,

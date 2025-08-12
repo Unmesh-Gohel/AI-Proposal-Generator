@@ -23,14 +23,17 @@ class ProposalTasks:
             context=[context],
         )
 
-    def write_proposal(self, agent, context):
+    def write_proposal(self, agent, context, portfolio_url):
         return Task(
-            description="Using the mapped skills and the job analysis, write a persuasive and professional proposal. "
-                        f"Use the following template to structure the proposal:\n\n"
-                        f"PROPOSAL TEMPLATE:\n---\n{PROPOSAL_TEMPLATE}\n---\n\n"
-                        f"Fill in the template with the user's mapped skills, making sure to sound confident and competent. "
-                        f"Do not make up experience you don't have. Be honest but frame the skills positively.",
-            expected_output="A complete, well-written proposal draft under 250 words.",
+            description=f"Write a persuasive and professional proposal using the mapped skills and job analysis. "
+                        f"The user's portfolio, which is the centerpiece of this proposal, is located at: {portfolio_url}\n\n"
+                        f"**Key Instructions:**\n"
+                        f"1. Use the provided PROPOSAL TEMPLATE.\n"
+                        f"2. Frame the proposal honestly: state that the user is new to the field but has tangible proof of their skills in their portfolio.\n"
+                        f"3. Directly embed the portfolio URL into the designated placeholder in the template.\n"
+                        f"4. The tone should be confident, professional, and proactive—not apologetic.\n\n"
+                        f"PROPOSAL TEMPLATE:\n---\n{PROPOSAL_TEMPLATE}\n---",
+            expected_output="A complete, well-written proposal draft under 250 words that strongly features the portfolio link.",
             agent=agent,
             context=[context],
         )

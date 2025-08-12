@@ -28,7 +28,7 @@ class ProposalCrew:
         self.agents = ProposalAgents(llm=llm)
         self.tasks = ProposalTasks()
 
-    def run(self, job_description, user_skills):
+    def run(self, job_description, user_skills, portfolio_url):
         # Instantiate Agents
         job_reader_agent = self.agents.job_reader_agent()
         skill_mapper_agent = self.agents.skill_mapper_agent()
@@ -36,7 +36,7 @@ class ProposalCrew:
         confidence_coach_agent = self.agents.confidence_coach_agent()
         review_agent = self.agents.review_agent()
 
-        # Instantiate Tasks with correct context
+        # Instantiate Tasks with correct context and inputs
         analyze_job_task = self.tasks.analyze_job_description(
             job_reader_agent, job_description
         )
@@ -44,7 +44,7 @@ class ProposalCrew:
             skill_mapper_agent, user_skills, context=analyze_job_task
         )
         write_proposal_task = self.tasks.write_proposal(
-            proposal_writer_agent, context=map_skills_task
+            proposal_writer_agent, context=map_skills_task, portfolio_url=portfolio_url
         )
         coach_confidence_task = self.tasks.coach_confidence(
             confidence_coach_agent, context=write_proposal_task
@@ -77,9 +77,10 @@ class ProposalCrew:
         return result
 
 if __name__ == "__main__":
-    print("## Welcome to the AI Proposal Generator ##")
-    print("-----------------------------------------")
+    print("## Welcome to the AI Proposal Generator (CLI Mode) ##")
+    print("-----------------------------------------------------")
 
+    # Example data for running in CLI mode
     job_description = """
     We are looking for a freelance Data Entry Specialist to help us with a short-term project.
     The ideal candidate will be responsible for accurately inputting customer data from various sources into our CRM system.
@@ -94,9 +95,10 @@ if __name__ == "__main__":
     - Quick learner, adapted to a new POS system in less than a week.
     - Detail-oriented, responsible for handling cash transactions accurately.
     """
+    portfolio_url = "https://github.com/your-username/your-repo"
 
     proposal_crew = ProposalCrew()
-    final_proposal = proposal_crew.run(job_description, user_skills)
+    final_proposal = proposal_crew.run(job_description, user_skills, portfolio_url)
 
     print("\n\n## Final Proposal ##")
     print("--------------------")
